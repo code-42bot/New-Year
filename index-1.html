@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffe8f1">
+<title>For my favourite human ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ffb8d0;--pink2:#ffe1eb;--rose:#ff80aa;--ink:#694b60;--cream:#fffaf6;--lilac:#e8ddff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff3f7;color:var(--ink);font-family:Nunito,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.42;background-image:radial-gradient(#ffb8d0 1.2px,transparent 1.2px);background-size:22px 22px}
+main{width:min(100% - 28px,880px);margin:auto;position:relative;z-index:1}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 2px;font-weight:900;color:#c56b91}
+.logo{display:flex;align-items:center;gap:8px}.logo span{background:#fff;border-radius:50%;padding:7px 10px;box-shadow:0 4px 14px #eeb8cc}
+.navtag{background:#fff;border:1px solid #f8d6e2;border-radius:30px;padding:8px 13px;font-size:.78rem}
+.hero{text-align:center;padding:38px 0 30px}
+.sticker-row{display:flex;justify-content:center;align-items:end;gap:clamp(14px,6vw,60px);margin:0 auto 10px}
+.character{font-size:clamp(3.5rem,11vw,6rem);filter:drop-shadow(0 8px 5px #d98eaa35);animation:bob 2.6s ease-in-out infinite}
+.character:nth-child(2){animation-delay:.5s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-10px) rotate(4deg)}}
+h1{font:900 clamp(2.8rem,9vw,5.7rem)/.98 Quicksand,sans-serif;letter-spacing:-.06em;color:#e879a1;margin:14px 0 12px;text-shadow:3px 4px 0 #fff}
+h1 span{display:block;color:#a88bd5;font-size:.72em;margin-top:7px}
+.subtitle{max-width:530px;margin:0 auto;color:#98778c;line-height:1.8;font-size:1rem}
+.squiggle{color:#f4a2bd;font-size:1.4rem;letter-spacing:8px;margin:13px}
+.card{background:#fff;border:2px solid #ffe0e9;border-radius:28px;box-shadow:0 12px 35px #e9a9c21c}
+.count-card{max-width:570px;margin:28px auto 0;padding:20px 15px 18px}
+.mini-title{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#c77e9d;font-weight:900}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:14px}
+.time{background:#fff1f6;border-radius:17px;padding:12px 3px}
+.time b{display:block;font:900 clamp(1.6rem,5vw,2.5rem) Quicksand;color:#db7b9e}.time small{font-size:.65rem;font-weight:900;letter-spacing:.1em;color:#b68a9e}
+section{margin:28px 0}
+.letter{padding:clamp(23px,5vw,42px);text-align:center;position:relative;overflow:hidden}
+.letter:after{content:"♡";position:absolute;right:17px;top:5px;font-size:4rem;color:#fff0f5;transform:rotate(15deg)}
+h2{font:900 clamp(1.8rem,5vw,2.6rem) Quicksand;color:#d9799e;margin:10px 0 15px}
+.letter p{line-height:1.95;color:#92758a;max-width:650px;margin:12px auto}
+.sign{font-weight:900;color:#b08acb!important;font-size:1.15rem}
+.gift{text-align:center;padding:30px 18px}
+.gift p{color:#9e8293;line-height:1.7}
+.btn{border:0;background:linear-gradient(135deg,#ffb8d0,#e4d4ff);color:#76536b;border-radius:30px;padding:14px 22px;font:900 .98rem Nunito;cursor:pointer;box-shadow:0 7px 0 #e8a9c2;transition:.2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 0 #e8a9c2}
+.reveal{display:none;max-width:620px;margin:22px auto 0;background:#fff4f8;border:2px dashed #f5b8ce;border-radius:22px;padding:22px;animation:pop .4s ease}
+.reveal.open{display:block}@keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+.reveal .big{font-size:2.6rem}.reveal p{color:#916f84;line-height:1.8}
+.wishes{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.wish{padding:20px 15px;text-align:center}
+.wish .emoji{font-size:2.1rem}.wish h3{font:900 1.08rem Quicksand;color:#c8799a;margin:10px 0 5px}.wish p{font-size:.85rem;line-height:1.6;color:#a18797;margin:0}
+.final{text-align:center;padding:30px 12px 55px}.final .characters{font-size:3.4rem;margin:12px}
+footer{text-align:center;color:#c39bad;font-size:.76rem;padding:0 0 25px}
+.floaty{position:fixed;z-index:5;pointer-events:none;animation:float 3s ease-out forwards}
+@keyframes float{to{transform:translateY(-220px) rotate(25deg);opacity:0}}
+@media(max-width:580px){.wishes{grid-template-columns:1fr}.wish{display:flex;align-items:center;text-align:left;gap:14px}.wish .emoji{min-width:42px}.hero{padding-top:28px}.countdown{gap:5px}.time{border-radius:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<nav><div class="logo"><span>🐻</span> tiny happiness club</div><div class="navtag">a surprise for you ♡</div></nav>
+<header class="hero">
+  <div class="sticker-row"><div class="character" aria-label="cute bear">🐻‍❄️</div><div class="character" aria-label="cute panda">🐼</div></div>
+  <div class="mini-title">a little bear-y special message</div>
+  <h1>Happy New Year<span>my sweet friend ♡</span></h1>
+  <p class="subtitle">Bears, hugs, pink clouds and a whole lot of love! I made this tiny corner of the internet just to make you smile. ദ്ദി ˉ͈̀꒳ˉ͈́ )✧</p>
+  <div class="squiggle">♡ ✿ ♡ ✿ ♡</div>
+  <div class="card count-card"><div class="mini-title" id="countLabel">waiting for our new year magic...</div>
+    <div class="countdown"><div class="time"><b id="days">00</b><small>DAYS</small></div><div class="time"><b id="hours">00</b><small>HOURS</small></div><div class="time"><b id="minutes">00</b><small>MINS</small></div><div class="time"><b id="seconds">00</b><small>SECS</small></div></div>
+  </div>
+</header>
+<section class="card letter">
+  <div class="mini-title">a note wrapped in a hug</div>
+  <h2>Hewwo, cutie! 💌</h2>
+  <p>I hope this new year brings you the kind of happiness that makes your cheeks hurt from smiling. I hope you get lots of reasons to laugh, lots of cozy days, pretty little surprises and everything your heart has been wishing for.</p>
+  <p>And whenever things feel a little difficult, remember that you are stronger than you know and more precious than you realise. Keep being your lovely, silly, wonderful self.</p>
+  <p class="sign">Sending you the biggest bear hug ever! 🧸</p>
+</section>
+<section class="gift">
+  <div class="mini-title">psst... a tiny present for you</div><h2>Boop the gift! 🎁</h2>
+  <p>One little click unlocks a pocketful of happy wishes.</p>
+  <button class="btn" id="giftBtn">Open my little gift ♡</button>
+  <div class="reveal" id="reveal"><div class="big">🧸💗🐼</div><h2>Surpriseee!</h2><p>Official permission to be happy, loved, spoiled with good food, take cute pictures, achieve your dreams and have the most beautiful year. This is your reminder that you deserve all the good things. ♡</p><div style="font-size:1.5rem">🌷🍓🫧🎀</div></div>
+</section>
+<section class="wishes">
+  <article class="card wish"><div class="emoji">🍓</div><div><h3>Sweet little moments</h3><p>May your everyday be sprinkled with joy.</p></div></article>
+  <article class="card wish"><div class="emoji">🫧</div><div><h3>Soft & peaceful days</h3><p>May your mind be calm and your heart feel light.</p></div></article>
+  <article class="card wish"><div class="emoji">🎀</div><div><h3>Dreams come true</h3><p>May lovely things find their way to you.</p></div></article>
+</section>
+<section class="final">
+  <div class="characters">🐻‍❄️　💞　🐼</div><h2>Stay cute. Stay magical.</h2>
+  <p style="color:#9e8293;line-height:1.8">Here's to another year of memories, laughter and silly little adventures.<br><b>Happy New Year 2027!</b> ✨</p>
+  <button class="btn" id="hugBtn">Send a million hugs 💕</button>
+</section>
+<footer>made with extra sprinkles, just for you ♡ · 2027</footer>
+</main>
+<script>
+const friendName="Bestie"; // change this to her name
+document.title=`A tiny New Year surprise for ${friendName} ♡`;
+const target=new Date(2027,0,1,0,0,0).getTime();
+const pad=n=>String(n).padStart(2,"0");
+function tick(){let t=target-Date.now();if(t<=0){document.getElementById("countLabel").textContent="it's our brand new year!! ♡";["days","hours","minutes","seconds"].forEach(x=>document.getElementById(x).textContent="00");return}
+document.getElementById("days").textContent=pad(Math.floor(t/86400000));document.getElementById("hours").textContent=pad(Math.floor(t/3600000)%24);document.getElementById("minutes").textContent=pad(Math.floor(t/60000)%60);document.getElementById("seconds").textContent=pad(Math.floor(t/1000)%60)}
+tick();setInterval(tick,1000);
+function sprinkle(){const items=["💗","💕","♡","🌸","🍓","✨","🎀","🧸"];for(let i=0;i<22;i++){let e=document.createElement("span");e.className="floaty";e.textContent=items[Math.floor(Math.random()*items.length)];e.style.left=Math.random()*95+"vw";e.style.bottom="12vh";e.style.fontSize=18+Math.random()*20+"px";document.body.appendChild(e);setTimeout(()=>e.remove(),3100)}}
+document.getElementById("giftBtn").addEventListener("click",e=>{let r=document.getElementById("reveal");r.classList.toggle("open");e.currentTarget.textContent=r.classList.contains("open")?"Close my gift ♡":"Open my little gift ♡";sprinkle()});
+document.getElementById("hugBtn").addEventListener("click",sprinkle);
+</script>
+</body></html>
